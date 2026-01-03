@@ -1,0 +1,7 @@
+1,Nguyen,Huy,hehehehe,123123.0,123123,123123
+2,Máy giặt Toshiba 7 Kg AW-L805AV (SG),Máy giặt,Toshiba,4390000.0,0,static/Image/0-1020x570-1020x570.jpg
+3,Lê Thanh Phong,ád,ád,123.0,123,static/Image/0-1020x570-1020x570.jpg
+4,Lê Thanh Phong,ád,ád,123.0,123,static/Image/0-1020x570-1020x570.jpg
+5,ádasd,ádasd,ádasd,123.0,123,static/Image/casper-tc-09is35-2-1.jpg
+6,Lê Thanh Phongasdasdas,ádasdasd,adasd,123.0,123,static/Image/tu-lanh-funiki-120-lit-hr-t6120tdg-1-1.jpg
+7,huy,hehe,nguyen,12.0,12,123
